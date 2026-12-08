@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-pv"
+tier = 3
+stability = "beta"
+language = "rust"
+description = "Pipe progress monitor (pv-inspired): rate, ETA, percentage through stdin/stdout with human-readable stats"
+upstream = []
+
+[contract]
+provides = ["sigmaos-pv"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "runtime integration"

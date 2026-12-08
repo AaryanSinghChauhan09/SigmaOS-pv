@@ -1,0 +1,18 @@
+[package]
+name = "SigmaOS-pv"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Pipe progress monitor (pv-inspired): rate, ETA, percentage through stdin/stdout with human-readable stats"
+
+[lib]
+name = "sigmaos_pv"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-pv"
+path = "src/main.rs"
+
+[dependencies]
+
+[workspace]
