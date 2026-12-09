@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~420 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** chore: forbid unsafe_code at crate roots (35 seconds ago)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: add AI-AGENT-STATUS.md (generated working/connection status + agent rules) (74 minutes ago)
+- **Working tree:** clean
 
 ## Connection status
 
@@ -25,7 +25,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## AI agent rules for future development
 
-Inspired by: SigmaOS fleet conventions (distro-grade engineering discipline)
+Inspired by: Debian pv
+- Study the named open-source counterpart(s) for interface,
+  edge-case, and packaging conventions; adopt what fits SigmaOS
+  identity and record deliberate divergences in the wiki.
 
 Fleet-wide rules (apply to every change in this repo):
 
