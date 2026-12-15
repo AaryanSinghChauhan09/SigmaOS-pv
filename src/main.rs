@@ -22,18 +22,23 @@ use sigmaos_pv::{status_line, Progress};
 
 const CHUNK: usize = 128 * 1024;
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-pv [options] [file]\n\
+const USAGE: &str = "usage: sigmaos-pv [options] [file]\n\
          \n\
          options:\n\
          \x20 -N, --name NAME     status label (default: stdin or file name)\n\
          \x20 -s, --size BYTES    expected total size (K/M/G/T suffixes ok)\n\
          \x20 -i, --interval MS   status refresh ms (default 200)\n\
          \x20 -q, --quiet         no status output\n\
-         \x20 -h, --help          this help"
-    );
+         \x20 -h, --help          this help";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn parse_size(s: &str) -> Result<u64, String> {
@@ -77,7 +82,7 @@ fn has_flag(args: &[String], shorts: &[&str], longs: &[&str]) -> bool {
 fn main() -> ExitCode {
     let args: Vec<String> = env::args().skip(1).collect();
     if args.is_empty() || has_flag(&args, &["-h"], &["--help"]) {
-        usage();
+        help();
     }
 
     let name = opt_value(&args, &["-N"], &["--name"]);
