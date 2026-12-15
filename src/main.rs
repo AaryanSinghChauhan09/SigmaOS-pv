@@ -129,8 +129,7 @@ fn main() -> ExitCode {
         i += 1;
     }
     if positional.len() > 1 {
-        eprintln!("sigmaos-pv: too many arguments");
-        return ExitCode::FAILURE;
+        usage();
     }
 
     // Open input: file arg or stdin.
