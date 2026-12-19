@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pv-maintenance
-description: Maintain SigmaOS-pv (system): Pipe progress monitor (pv-inspired): rate, ETA, percentage through stdin/stdout with human-readable stats
+description: "Maintain SigmaOS-pv (system): Pipe progress monitor (pv-inspired): rate, ETA, percentage through stdin/stdout with human-readable stats"
 ---
 
 # SigmaOS-pv Maintenance & Parity Skill
