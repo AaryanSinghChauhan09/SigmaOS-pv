@@ -1,12 +1,12 @@
 # Changelog
 
-All notable changes to `SigmaOS-pv` are documented in this file.
+## Unreleased
 
-The format is based on Keep a Changelog, and this project adheres to
-Semantic Versioning for its component contract.
+### Fixed
 
-## [Unreleased]
+- route arg errors to usage(), --help to help() (2026-12-15, `4e70365`)
+- --help prints usage to stdout and exits 0 (2026-12-15, `242ee54`)
 
-### Added
+### Changed
 
-- Initial SigmaOS component implementation: Pipe progress monitor (pv-inspired): rate, ETA, percentage through stdin/stdout with human-readable stats.
+- Initial component: SigmaOS-pv (2026-12-08, `74a9a7d`)
