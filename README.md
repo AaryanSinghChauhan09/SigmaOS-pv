@@ -3,7 +3,7 @@
 - **Description:** Pipe progress monitor (pv-inspired): rate, ETA, percentage through stdin/stdout with human-readable stats
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~424 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-pv`
 
 ## CLI
